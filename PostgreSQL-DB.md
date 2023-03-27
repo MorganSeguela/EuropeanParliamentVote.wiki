@@ -27,14 +27,11 @@ This image was made with [MOCODO](https://www.mocodo.net/).
 * represents - A parliamentarian **represents** a country inside the parliament.
 * is part of - A parliamentarian **is part of** a political group in the EU parliament. The fact that it might change overtime is not yet taken into account.
 * is member of - A parliamentarian **is a member of** a political group in their country. The fact that it might change overtime is not yet taken into account.
-
 * gives - Parliamentarian **gives** their vote to a content.
-
 * concerns - Votes **concerns** a Report,, ammendment and so on.
 * contains - When a text is voted, it **contains** amendments.
 * recorded in - Each vote is **recorded in** a minutes or "Procès-Verbal" 
 * choose - A parliamentarian finally **choose** to vote for, against or abstain to a content.
 * intention: a parliamentarian has an **intention** to vote for, against or abstain
-
 * sits on - A parliamentarian **sits on** a seat. 
 * is in - A seat **is in** and depends on the parliament.
