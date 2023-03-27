@@ -13,13 +13,13 @@ This image was made with [MOCODO](https://www.mocodo.net/).
 
 ## Entity
 * Parliamentarian - Only contains main information. It is important to note that seats depends on the date and the parliament. Also, as their political group (european-wide and national-wide) might change overtime, so they have their own entities.
-* Country - Country that sent the parliamentarian. We do not consider mandates yet.
-* PoliticalGroup: Only contains the name, but other columns might be added in the future (start-end of membership).
-* NationalPoliticalGroup: Only contains the name, but other columns might be added in the future. We did not associate the country with  this entity as it is possible for a Parliamentarian to be independent and the link to its country would be lost.
+- Country - Country that sent the parliamentarian. We do not consider mandates yet.
+- PoliticalGroup: Only contains the name, but other columns might be added in the future (start-end of membership).
+- NationalPoliticalGroup: Only contains the name, but other columns might be added in the future. We did not associate the country with  this entity as it is possible for a Parliamentarian to be independent and the link to its country would be lost.
 * Votes - vote given by a parliamentarian to a content (Report, amendment, and so on)
-* VoteInformation - contain information about the vote (amendment, planning, and so on)
-* Minutes - minutes of votes of the day, and the url that links to it.
-* Text - text information (reference, name and url to the text). It is not in voteContent as a text might have multiple amendments.
+- VoteInformation - contain information about the vote (amendment, planning, and so on)
+- Minutes - minutes of votes of the day, and the url that links to it.
+- Text - text information (reference, name and url to the text). It is not in voteContent as a text might have multiple amendments.
 * Seat - Permits to draw parliament seats and who use them. Use corresponds to the group of people that sits there.
 * parliament - contains main information about parliament
 
@@ -27,11 +27,11 @@ This image was made with [MOCODO](https://www.mocodo.net/).
 * represents - A parliamentarian **represents** a country inside the parliament.
 * is part of - A parliamentarian **is part of** a political group in the EU parliament. The fact that it might change overtime is not yet taken into account.
 * is member of - A parliamentarian **is a member of** a political group in their country. The fact that it might change overtime is not yet taken into account.
-* gives - Parliamentarian **gives** their vote to a content.
+- gives - Parliamentarian **gives** their vote to a content.
 * concerns - Votes **concerns** a Report,, ammendment and so on.
 * contains - When a text is voted, it **contains** amendments.
 * recorded in - Each vote is **recorded in** a minutes or "Procès-Verbal" 
 * choose - A parliamentarian finally **choose** to vote for, against or abstain to a content.
 * intention: a parliamentarian has an **intention** to vote for, against or abstain
-* sits on - A parliamentarian **sits on** a seat. 
-* is in - A seat **is in** and depends on the parliament.
+- sits on - A parliamentarian **sits on** a seat. 
+- is in - A seat **is in** and depends on the parliament.
