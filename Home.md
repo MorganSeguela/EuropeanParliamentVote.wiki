@@ -8,6 +8,6 @@ The main objective of this project is to create a website with a data visualizat
 ### Steps
 To do so, we focused on these steps:
 1. Retrieve data from the european parliament website, et clean them
-2. Setup the PostgreSQL DB
+2. Setup the PostgreSQL DB (more information [here](https://github.com/MorganSeguela/EuropeanParliamentVote/wiki/PostgreSQL-DB))
 
 
