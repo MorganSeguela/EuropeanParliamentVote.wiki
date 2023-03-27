@@ -11,7 +11,7 @@ The first stage relies on the Entity-Relationship. Based on retrieved data we pr
 
 This image was made with [MOCODO](https://www.mocodo.net/). 
 
-## ENTITY
+## Entity
 * Parliamentarian - Only contains main information. It is important to note that seats depends on the date and the parliament. Also, as their political group (european-wide and national-wide) might change overtime, so they have their own entities.
 * Country - Country that sent the parliamentarian. We do not consider mandates yet.
 * PoliticalGroup: Only contains the name, but other columns might be added in the future (start-end of membership).
