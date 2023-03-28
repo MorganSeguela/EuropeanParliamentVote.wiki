@@ -35,3 +35,21 @@ This image was made with [MOCODO](https://www.mocodo.net/).
 * intention: a parliamentarian has an **intention** to vote for, against or abstain
 - sits on - A parliamentarian **sits on** a seat. 
 - is in - A seat **is in** and depends on the parliament.
+
+
+# Logical Data Model
+
+## Merise Rules used
+Based on the Conceptual Data Model, we apply Merise rules:
+- 1-N association: The 1 side entity sends its Primary Key to the N side entity.
+- N-N association: A new table is created for this association.
+
+## Proposed Model
+This result in the following LDM.
+![MLD_european_parliament drawio](https://user-images.githubusercontent.com/16230627/228221988-563bf563-8ba9-4daf-aa1a-38b1ec68b8e7.svg)
+
+
+# Physical Data Model
+
+The database creation follows this model, and is translated in the creation file in DB directory.
+
