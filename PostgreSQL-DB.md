@@ -46,7 +46,7 @@ Based on the Conceptual Data Model, we apply Merise rules:
 
 ## Proposed Model
 This result in the following LDM.
-![MLD_european_parliament drawio](https://user-images.githubusercontent.com/16230627/228221988-563bf563-8ba9-4daf-aa1a-38b1ec68b8e7.svg)
+![MLD_european_parliament](https://user-images.githubusercontent.com/16230627/228228533-267203be-ac74-4e4b-aa5d-d9a0905dc108.svg)
 
 
 # Physical Data Model
