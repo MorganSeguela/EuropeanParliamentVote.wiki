@@ -7,7 +7,9 @@ The main objective of this project is to create a website with a data visualizat
 
 ### Steps
 To do so, we focused on these steps:
-1. Retrieve data from the european parliament website, et clean them
-2. Setup the PostgreSQL DB (more information [here](https://github.com/MorganSeguela/EuropeanParliamentVote/wiki/PostgreSQL-DB))
+1. Create and setup the PostgreSQL DB (more information [here](https://github.com/MorganSeguela/EuropeanParliamentVote/wiki/PostgreSQL-DB))
+2. Retrieve data from the European Parliament website, clean them and upload them in the DB
+3. Create data visualization with R shiny
+4. Create a website that integrate the R-shiny app
 
 
